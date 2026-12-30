@@ -1,0 +1,3133 @@
+{
+  "generatedAt": "2026-12-30T13:54:43.284046+08:00",
+  "quotes": {
+    "page": 0,
+    "pageSize": 0,
+    "total": 18,
+    "noPage": true,
+    "list": [
+      {
+        "workflowId": "01a2c576-1c61-7794-a632-25053cd2b767",
+        "workflowStartedAt": 1798609182000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625533662368",
+        "latestSnapshotId": "32625536235936",
+        "quoteNumber": "",
+        "quoteName": "万华化学集团宁波园区环境检测（己二胺-己二胺装置废水排放口）",
+        "remark": "2027年1月",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "万华化学（宁波）有限公司",
+        "reportIssuerIds": [
+          "32625533662369"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）有限公司"
+        ],
+        "contactName": "梅青阳",
+        "standardPrice": 734.58,
+        "actualPrice": 693,
+        "discountPercent": 100,
+        "quoterUserId": "611159526095192079",
+        "quoterNickname": "王宁",
+        "businessOwnerId": "611159526095192079",
+        "businessOwnerName": "王宁",
+        "quoteTimeUnix": 1798608938000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c565-8204-7832-a0c3-5dbdcc0607a4",
+        "workflowStartedAt": 1798608094000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625446743264",
+        "latestSnapshotId": "32625475282464",
+        "quoteNumber": "",
+        "quoteName": "万华化学集团宁波园区环境检测（造气-灰水）",
+        "remark": "2027年1月；出烷基汞附表",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "万华化学（宁波）有限公司",
+        "reportIssuerIds": [
+          "32625446743265"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）有限公司"
+        ],
+        "contactName": "梅青阳",
+        "standardPrice": 734.58,
+        "actualPrice": 734.58,
+        "discountPercent": 100,
+        "quoterUserId": "611159526095192079",
+        "quoterNickname": "王宁",
+        "businessOwnerId": "611159526095192079",
+        "businessOwnerName": "王宁",
+        "quoteTimeUnix": 1798607580000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c55b-e964-7127-abb0-cedfaf141120",
+        "workflowStartedAt": 1798607465000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625421627168",
+        "latestSnapshotId": "32625422232288",
+        "quoteNumber": "",
+        "quoteName": "万华化学集团宁波园区环境检测（联合-盐水排放口）",
+        "remark": "2027年1月",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "万华化学（宁波）有限公司",
+        "reportIssuerIds": [
+          "32625421627169"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）有限公司"
+        ],
+        "contactName": "梅青阳",
+        "standardPrice": 1936.62,
+        "actualPrice": 1827,
+        "discountPercent": 100,
+        "quoterUserId": "611159526095192079",
+        "quoterNickname": "王宁",
+        "businessOwnerId": "611159526095192079",
+        "businessOwnerName": "王宁",
+        "quoteTimeUnix": 1798607188000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c566-c22c-7173-844f-f775d7ca95c9",
+        "workflowStartedAt": 1798608176000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625410822304",
+        "latestSnapshotId": "32625484846304",
+        "quoteNumber": "",
+        "quoteName": "浙江中一检测研究院股份有限公司",
+        "remark": "",
+        "entrustingPartyRemark": "宁波市镇海区九龙湖镇龙庄路877号、   宁波市镇海区九龙湖镇 长石东街1-6幢",
+        "approvalStatus": 2,
+        "clientOrganizationName": "宁波夏拓智能科技有限公司",
+        "reportIssuerIds": [
+          "uwZBhbpmJ3tdTok8mNjR0"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波夏拓智能科技有限公司"
+        ],
+        "contactName": "王娟",
+        "standardPrice": 5439.92,
+        "actualPrice": 5000,
+        "discountPercent": 100,
+        "quoterUserId": "607664789975465988",
+        "quoterNickname": "郑刚超",
+        "businessOwnerId": "607664789975465988",
+        "businessOwnerName": "郑刚超",
+        "quoteTimeUnix": 1798607019000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c533-10e4-7d81-a734-e55916b0f337",
+        "workflowStartedAt": 1798604788000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625221341152",
+        "latestSnapshotId": "32625268027296",
+        "quoteNumber": "",
+        "quoteName": "宁波宁慈康复医院2027年自行监测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "宁波宁慈康复医院",
+        "reportIssuerIds": [
+          "nKelecpqnMGAdI9xgoehF"
+        ],
+        "projectKind": "排污许可监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波宁慈康复医院"
+        ],
+        "contactName": "朱辉",
+        "standardPrice": 68806.72,
+        "actualPrice": 52000,
+        "discountPercent": 100,
+        "quoterUserId": "607664797575544836",
+        "quoterNickname": "唐科宇",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798604058000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c569-2b56-7e5f-99e5-fc6361795631",
+        "workflowStartedAt": 1798608334000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625025588896",
+        "latestSnapshotId": "32625494595232",
+        "quoteNumber": "",
+        "quoteName": "航天长征（临海）环境科技有限责任公司环保自行监测项目（2027年）",
+        "remark": "现场核算全年需一组42天，核算单日5200元",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "航天长征（临海）环境科技有限责任公司",
+        "reportIssuerIds": [
+          "omNPRwPCHZ3c1G1GPIbjT"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "航天长征（临海）环境科技有限责任公司"
+        ],
+        "contactName": "刘爽",
+        "standardPrice": 195040,
+        "actualPrice": 221661,
+        "discountPercent": 100,
+        "quoterUserId": "611150043394605071",
+        "quoterNickname": "金曜杰",
+        "businessOwnerId": "611150043394605071",
+        "businessOwnerName": "金曜杰",
+        "quoteTimeUnix": 1798600999000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c506-6147-78d5-ba8f-ca0be49d1da7",
+        "workflowStartedAt": 1798601859000,
+        "changeWorkflowId": "01a2c577-5437-773b-868d-4cb73c79350b",
+        "changeWorkflowStartedAt": 1798609262000,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32625016352736",
+        "latestSnapshotId": "32625098511776",
+        "quoteNumber": "ZYZJ/Y-J-HJ260010",
+        "quoteName": "万华化学集团宁波园区环境检测（环保科技-废水总排口）",
+        "remark": "2027年1月",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 5,
+        "clientOrganizationName": "万华化学（宁波）有限公司",
+        "reportIssuerIds": [
+          "IfgHygCyQyO9ORgh9GS0O"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）有限公司"
+        ],
+        "contactName": "梅青阳",
+        "standardPrice": 1936.62,
+        "actualPrice": 1827,
+        "discountPercent": 100,
+        "quoterUserId": "611159526095192079",
+        "quoterNickname": "王宁",
+        "businessOwnerId": "611159526095192079",
+        "businessOwnerName": "王宁",
+        "quoteTimeUnix": 1798600855000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c455-2973-743e-982a-65a49d25058f",
+        "workflowStartedAt": 1798590245000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32624301789856",
+        "latestSnapshotId": "32624336831712",
+        "quoteNumber": "",
+        "quoteName": "宁波海利达电器有限公司环境检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 4,
+        "clientOrganizationName": "宁波海利达电器有限公司",
+        "reportIssuerIds": [
+          "ln3Iw9_t4sOGJAUpizg5L"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波海利达电器有限公司"
+        ],
+        "contactName": "周经理",
+        "standardPrice": 2120,
+        "actualPrice": 2000,
+        "discountPercent": 100,
+        "quoterUserId": "613203795907706895",
+        "quoterNickname": "刘臻",
+        "businessOwnerId": "613203795907706895",
+        "businessOwnerName": "刘臻",
+        "quoteTimeUnix": 1798589690000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c4ec-e54a-79a8-8587-981d59901faa",
+        "workflowStartedAt": 1798600189000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32621788929888",
+        "latestSnapshotId": "32624973477280",
+        "quoteNumber": "",
+        "quoteName": "宁波新桥化工有限公司",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "宁波新桥化工有限公司",
+        "reportIssuerIds": [
+          "32621788929889"
+        ],
+        "projectKind": "排污许可监测,委托检测,企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波新桥化工有限公司"
+        ],
+        "contactName": "冯小雨",
+        "standardPrice": 208237,
+        "actualPrice": 136000,
+        "discountPercent": 100,
+        "quoterUserId": "607664791871291396",
+        "quoterNickname": "孙健超",
+        "businessOwnerId": "607664791871291396",
+        "businessOwnerName": "孙健超",
+        "quoteTimeUnix": 1798550427000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c113-851a-7baf-b63f-f55d43cbe9dd",
+        "workflowStartedAt": 1798535612000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32620840204832",
+        "latestSnapshotId": "32625130174368",
+        "quoteNumber": "ZYZJ/Y-J-HJ260012",
+        "quoteName": "宁波华清环保技术有限公司环境检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波华清环保技术有限公司",
+        "reportIssuerIds": [
+          "32620840204833"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波华清环保技术有限公司"
+        ],
+        "contactName": "蔡胜男",
+        "standardPrice": 6360,
+        "actualPrice": 6000,
+        "discountPercent": 100,
+        "quoterUserId": "602212901649907717",
+        "quoterNickname": "褚震",
+        "businessOwnerId": "602212901649907717",
+        "businessOwnerName": "褚震",
+        "quoteTimeUnix": 1798535603000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c0bf-76d3-7eb2-8902-2cbe1b6fb610",
+        "workflowStartedAt": 1798530103000,
+        "changeWorkflowId": "01a2c56d-4c92-7829-8490-ad1e1c8b3dc5",
+        "changeWorkflowStartedAt": 1798608604000,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32620173644832",
+        "latestSnapshotId": "32625125536544",
+        "quoteNumber": "ZYZJ/Y-J-HJ260011",
+        "quoteName": "台州湾经济技术开发区南洋片区（医化园区）现状监测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 5,
+        "clientOrganizationName": "浙江泰诚环境科技有限公司",
+        "reportIssuerIds": [
+          "cITOPbBh1qaXmKDpPpLoP"
+        ],
+        "projectKind": "环境影响评价监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": null,
+        "contactName": "徐怡",
+        "standardPrice": 52978.8,
+        "actualPrice": 33100,
+        "discountPercent": 100,
+        "quoterUserId": "611150043394605071",
+        "quoterNickname": "金曜杰",
+        "businessOwnerId": "611150043394605071",
+        "businessOwnerName": "金曜杰",
+        "quoteTimeUnix": 1798525188000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c0a4-2485-7159-90b8-1047cc049015",
+        "workflowStartedAt": 1798528312000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 1,
+        "quoteSource": 1,
+        "id": "32619989783136",
+        "latestSnapshotId": "32620783804960",
+        "quoteNumber": "ZYZJ/Y-J-HJ260006",
+        "quoteName": "万华化学（宁波）氯碱有限公司1月检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "万华化学（宁波）氯碱有限公司",
+        "reportIssuerIds": [
+          "hH2YH96bOGL3QIciuZ9YA"
+        ],
+        "projectKind": "排污许可监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）氯碱有限公司"
+        ],
+        "contactName": "欧阳坚",
+        "standardPrice": 9944.25,
+        "actualPrice": 9083.53,
+        "discountPercent": 100,
+        "quoterUserId": "607664797575544836",
+        "quoterNickname": "唐科宇",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798522315000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2bfb6-3428-7e23-85a4-8f77fd52abcf",
+        "workflowStartedAt": 1798512719000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 1,
+        "quoteSource": 1,
+        "id": "32619291632032",
+        "latestSnapshotId": "32619518632992",
+        "quoteNumber": "ZYZJ/Y-J-HJ260003",
+        "quoteName": "宁波纬林机械配件有限公司",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波纬林机械配件有限公司",
+        "reportIssuerIds": [
+          "Ia0MGOpamSHXavvsgrIk5"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波纬林机械配件有限公司"
+        ],
+        "contactName": "岑家志",
+        "standardPrice": 5538.5,
+        "actualPrice": 5500,
+        "discountPercent": 100,
+        "quoterUserId": "607664791871291396",
+        "quoterNickname": "孙健超",
+        "businessOwnerId": "607664791871291396",
+        "businessOwnerName": "孙健超",
+        "quoteTimeUnix": 1798511406000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2bf7f-f7cc-7010-9478-9667ad845c70",
+        "workflowStartedAt": 1798509164000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 1,
+        "quoteSource": 1,
+        "id": "32619129076832",
+        "latestSnapshotId": "32619511539168",
+        "quoteNumber": "ZYZJ/Y-J-HJ260002",
+        "quoteName": "宁波市镇海区骆驼车达人汽车养护服务部噪声检测",
+        "remark": "报告委托单位，发票抬头为宁波市镇海区综合行政执法局骆驼综合行政执法中队",
+        "entrustingPartyRemark": "宁波市镇海区综合行政执法局骆驼综合行政执法中队",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波市镇海区综合行政执法局（宁波市镇海区综合行政执法指导办公室）",
+        "reportIssuerIds": [
+          "LhveHu3yXAEj22wiFf9Qv"
+        ],
+        "projectKind": "执法监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波市镇海区骆驼车达人养护服务部"
+        ],
+        "contactName": "张恒",
+        "standardPrice": 1170.24,
+        "actualPrice": 1104,
+        "discountPercent": 100,
+        "quoterUserId": "607664805192400900",
+        "quoterNickname": "林尊麟",
+        "businessOwnerId": "607664805192400900",
+        "businessOwnerName": "林尊麟",
+        "quoteTimeUnix": 1798508866000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2bf84-1567-7099-8b61-505cdc34b099",
+        "workflowStartedAt": 1798509434000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 1,
+        "quoteSource": 1,
+        "id": "32619095869088",
+        "latestSnapshotId": "32619264062304",
+        "quoteNumber": "ZYZJ/Y-J-HJ260001",
+        "quoteName": "宁波帝尔特换热科技有限公司环境检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波帝尔特换热科技有限公司",
+        "reportIssuerIds": [
+          "PjwL92cmE_mTEbpJDEEYp"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波帝尔特换热科技有限公司"
+        ],
+        "contactName": "乐天",
+        "standardPrice": 2917.12,
+        "actualPrice": 2500,
+        "discountPercent": 100,
+        "quoterUserId": "607664795679719428",
+        "quoterNickname": "徐磊杰",
+        "businessOwnerId": "607664795679719428",
+        "businessOwnerName": "徐磊杰",
+        "quoteTimeUnix": 1798508348000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2bf70-22f7-7843-bf97-274b02261649",
+        "workflowStartedAt": 1798508127000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32619065801760",
+        "latestSnapshotId": "32619081167072",
+        "quoteNumber": "",
+        "quoteName": "宁波枫林绿色能源开发有限公司",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "宁波枫林绿色能源开发有限公司",
+        "reportIssuerIds": [
+          "OokQ9jYCwTT6csnuRqbRX"
+        ],
+        "projectKind": "企业自行监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波枫林绿色能源开发有限公司"
+        ],
+        "contactName": "李永啸",
+        "standardPrice": 16218,
+        "actualPrice": 13000,
+        "discountPercent": 100,
+        "quoterUserId": "602212901649907717",
+        "quoterNickname": "褚震",
+        "businessOwnerId": "602212901649907717",
+        "businessOwnerName": "褚震",
+        "quoteTimeUnix": 1798507878000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2bbb4-8680-7bbe-bb37-9537538d8384",
+        "workflowStartedAt": 1798445500000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 1,
+        "quoteSource": 1,
+        "id": "32615064566368",
+        "latestSnapshotId": "32619522266912",
+        "quoteNumber": "ZYZJ/Y-J-HJ260004",
+        "quoteName": "台晶（宁波）电子有限公司废水比对",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "台晶（宁波）电子有限公司",
+        "reportIssuerIds": [
+          "E9Mvraw5uh0U8JFxdBxEk"
+        ],
+        "projectKind": "在线比对监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "台晶（宁波）电子有限公司"
+        ],
+        "contactName": "王静",
+        "standardPrice": 22896,
+        "actualPrice": 22896,
+        "discountPercent": 100,
+        "quoterUserId": "607664797575544836",
+        "quoterNickname": "唐科宇",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798445359000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c4e6-c6d6-7742-a280-068bb6844a89",
+        "workflowStartedAt": 1798599788000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 1,
+        "id": "32614712580384",
+        "latestSnapshotId": "32624948037024",
+        "quoteNumber": "",
+        "quoteName": "台晶（宁波）电子有限公司2027年自行监测",
+        "remark": "合同已签，与废水比对、晶创同步采样，预计总计耗时24天",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 2,
+        "clientOrganizationName": "台晶（宁波）电子有限公司",
+        "reportIssuerIds": [
+          "JuUKIFW4iGs180ayXeWLE"
+        ],
+        "projectKind": "排污许可监测,委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "台晶（宁波）电子有限公司"
+        ],
+        "contactName": "王静",
+        "standardPrice": 77782.8,
+        "actualPrice": 77782.8,
+        "discountPercent": 100,
+        "quoterUserId": "607664797575544836",
+        "quoterNickname": "唐科宇",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798439859000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      }
+    ]
+  },
+  "initiations": {
+    "page": 0,
+    "pageSize": 0,
+    "total": 6,
+    "noPage": true,
+    "list": [
+      {
+        "workflowId": "01a2c4d6-92a8-76b9-a674-a30869d80b84",
+        "workflowStartedAt": 1798598726000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "32619989783136",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32624424242336",
+        "latestSnapshotId": "32625412210848",
+        "quoteNumber": "ZYZJ/B-J-HJ260014",
+        "quoteName": "万华化学（宁波）氯碱有限公司1月检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "万华化学（宁波）氯碱有限公司",
+        "reportIssuerIds": [
+          "gkgvnlh9ilGiGCaZYQlfd"
+        ],
+        "projectKind": "排污许可监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "万华化学（宁波）氯碱有限公司"
+        ],
+        "contactName": "欧阳坚",
+        "standardPrice": 9224.12,
+        "actualPrice": 9083.53,
+        "discountPercent": 98.36,
+        "quoterUserId": "602212894234378245",
+        "quoterNickname": "王佳晴",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798591603000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c0a8-d2ec-7889-a253-d875021416d5",
+        "workflowStartedAt": 1798528619000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "32615064566368",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32620254081184",
+        "latestSnapshotId": "32620777115232",
+        "quoteNumber": "ZYZJ/B-J-HJ260005",
+        "quoteName": "台晶（宁波）电子有限公司废水比对",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "台晶（宁波）电子有限公司",
+        "reportIssuerIds": [
+          "sbxFHdepqcfZbZjee05sr"
+        ],
+        "projectKind": "在线比对监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "台晶（宁波）电子有限公司"
+        ],
+        "contactName": "王静",
+        "standardPrice": 5533.2,
+        "actualPrice": 22896,
+        "discountPercent": 413.79,
+        "quoterUserId": "602212894234378245",
+        "quoterNickname": "王佳晴",
+        "businessOwnerId": "607664797575544836",
+        "businessOwnerName": "唐科宇",
+        "quoteTimeUnix": 1798526445000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c064-e9d7-73da-8395-d5c355ada4c9",
+        "workflowStartedAt": 1798524169000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "32619129076832",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32619820125088",
+        "latestSnapshotId": "32620788717792",
+        "quoteNumber": "ZYZJ/B-J-HJ260007",
+        "quoteName": "宁波市镇海区骆驼车达人汽车养护服务部噪声检测",
+        "remark": "报告委托单位，发票抬头为宁波市镇海区综合行政执法局骆驼综合行政执法中队",
+        "entrustingPartyRemark": "宁波市镇海区综合行政执法局骆驼综合行政执法中队",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波市镇海区综合行政执法局（宁波市镇海区综合行政执法指导办公室）",
+        "reportIssuerIds": [
+          "oJPh_4xm2woNQwjNs4m0W"
+        ],
+        "projectKind": "执法监测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波市镇海区骆驼车达人养护服务部"
+        ],
+        "contactName": "张恒",
+        "standardPrice": 148.4,
+        "actualPrice": 1104,
+        "discountPercent": 743.93,
+        "quoterUserId": "602212894234378245",
+        "quoterNickname": "王佳晴",
+        "businessOwnerId": "607664805192400900",
+        "businessOwnerName": "林尊麟",
+        "quoteTimeUnix": 1798519664000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c0dc-f4e4-7ab2-93b7-0797a36909e0",
+        "workflowStartedAt": 1798532036000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "32619291632032",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32619733556064",
+        "latestSnapshotId": "32625133828576",
+        "quoteNumber": "ZYZJ/B-J-HJ260013",
+        "quoteName": "宁波纬林机械配件有限公司",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波纬林机械配件有限公司",
+        "reportIssuerIds": [
+          "0jNpaLhIjhS1wXfsrUDjL"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波纬林机械配件有限公司"
+        ],
+        "contactName": "岑家志",
+        "standardPrice": 4149.9,
+        "actualPrice": 5500,
+        "discountPercent": 132.53,
+        "quoterUserId": "611862399858769935",
+        "quoterNickname": "李欣彧",
+        "businessOwnerId": "607664791871291396",
+        "businessOwnerName": "孙健超",
+        "quoteTimeUnix": 1798518311000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "成交"
+      },
+      {
+        "workflowId": "01a2c445-42da-778a-a053-aacde7b5ca22",
+        "workflowStartedAt": 1798589203000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32619319612704",
+        "latestSnapshotId": "32624742120864",
+        "quoteNumber": "ZYZJ/B-J-HJ260009",
+        "quoteName": "浙江凯玛卫浴有限公司环境检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "浙江凯玛卫浴有限公司",
+        "reportIssuerIds": [
+          "meMEtpf0t0F5bzA5NAqlX"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "浙江凯玛卫浴有限公司"
+        ],
+        "contactName": "冯经理",
+        "standardPrice": 3174.7,
+        "actualPrice": 4500,
+        "discountPercent": 141.75,
+        "quoterUserId": "602212890476281861",
+        "quoterNickname": "沈辰辰",
+        "businessOwnerId": "602212890476281861",
+        "businessOwnerName": "沈辰辰",
+        "quoteTimeUnix": 1798511844000,
+        "validDays": 30,
+        "valid": true,
+        "dealStatus": "未成交"
+      },
+      {
+        "workflowId": "01a2c038-a5ae-7340-b1e5-de6bbd2c1ba1",
+        "workflowStartedAt": 1798521268000,
+        "changeWorkflowId": "",
+        "changeWorkflowStartedAt": 0,
+        "prePriceQuoteId": "32619095869088",
+        "orderStatus": 0,
+        "quoteSource": 0,
+        "id": "32619276631136",
+        "latestSnapshotId": "32620808052832",
+        "quoteNumber": "ZYZJ/B-J-HJ260008",
+        "quoteName": "宁波帝尔特换热科技有限公司环境检测",
+        "remark": "",
+        "entrustingPartyRemark": "",
+        "approvalStatus": 3,
+        "clientOrganizationName": "宁波帝尔特换热科技有限公司",
+        "reportIssuerIds": [
+          "n9cNSaLoE4lVZx_C9tFhg"
+        ],
+        "projectKind": "委托检测",
+        "domainCategories": [
+          "ECO_ENV"
+        ],
+        "subjectOrganizationNames": [
+          "宁波帝尔特换热科技有限公司"
+        ],
+        "contactName": "乐天",
+        "standardPrice": 2509.02,
+        "actualPrice": 2500,
+        "discountPercent": 99.51,
+        "quoterUserId": "602212892372107269",
+        "quoterNickname": "全贺英",
+        "businessOwnerId": "607664795679719428",
+        "businessOwnerName": "徐磊杰",
+        "quoteTimeUnix": 1798511172000,
+        "validDays": 60,
+        "valid": true,
+        "dealStatus": "成交"
+      }
+    ]
+  },
+  "contracts": {
+    "data": [
+      {
+        "isOpenEnded": false,
+        "contractId": "32625526913888",
+        "contractNo": "",
+        "reportIssuerIds": [],
+        "remark": "",
+        "entrustingPartyId": "31005933507488",
+        "entrustingPartyName": "浙江凯玛卫浴有限公司",
+        "contractKind": "SUPPLEMENT",
+        "priceKind": "CLOSED",
+        "contractCategory": "",
+        "contractAmount": "4500.00",
+        "projectName": "浙江凯玛卫浴有限公司环境检测",
+        "entrustingAgentName": "冯经理",
+        "entrustedAgentName": "沈辰辰",
+        "entrustedAgentId": "602212890476281861",
+        "businessOwnerId": "602212890476281861",
+        "businessOwnerName": "沈辰辰",
+        "customerServiceUserId": "611862399858769935",
+        "customerServiceName": "李欣彧",
+        "paymentMethod": "ONE_TIME_BEFORE_REPORT",
+        "projectStartDate": 0,
+        "approvalStatus": 1,
+        "signStatus": 0,
+        "updatedAt": 1798609410000,
+        "createdAt": 1798608833000,
+        "generatedContractFileId": "",
+        "generatedSignPromiseFileId": "",
+        "technicalAttachmentFileId": "",
+        "technicalAttachmentFile": null,
+        "priceQuotes": [
+          {
+            "isDispatched": false,
+            "id": "32625526917152",
+            "contractId": "32625526913888",
+            "priceQuoteId": "32619319612704",
+            "priceQuoteSnapshotId": "32624742120864",
+            "quoteNumber": "ZYZJ/B-J-HJ260009",
+            "quoteName": "浙江凯玛卫浴有限公司环境检测",
+            "priceQuoteTotal": "0.00",
+            "infoCompletionStatus": "",
+            "receivableStatus": "",
+            "testingDomains": null,
+            "inspectionSubjects": null
+          }
+        ],
+        "attachmentFileIdList": null,
+        "attachmentFileList": []
+      },
+      {
+        "isOpenEnded": false,
+        "contractId": "32625196451744",
+        "contractNo": "ZYZJ/S-J-HJ260002",
+        "reportIssuerIds": [],
+        "remark": "",
+        "entrustingPartyId": "31006070550496",
+        "entrustingPartyName": "宁波纬林机械配件有限公司",
+        "contractKind": "SUPPLEMENT",
+        "priceKind": "CLOSED",
+        "contractCategory": "",
+        "contractAmount": "5500.00",
+        "projectName": "宁波纬林机械配件有限公司环境检测",
+        "entrustingAgentName": "岑家志",
+        "entrustedAgentName": "孙健超",
+        "entrustedAgentId": "607664791871291396",
+        "businessOwnerId": "607664791871291396",
+        "businessOwnerName": "孙健超",
+        "customerServiceUserId": "611862399858769935",
+        "customerServiceName": "李欣彧",
+        "paymentMethod": "ONE_TIME_BEFORE_REPORT",
+        "projectStartDate": 0,
+        "approvalStatus": 8,
+        "signStatus": 1,
+        "updatedAt": 1798604089000,
+        "createdAt": 1798603669000,
+        "generatedContractFileId": "652758651102035983",
+        "generatedSignPromiseFileId": "",
+        "technicalAttachmentFileId": "",
+        "technicalAttachmentFile": null,
+        "priceQuotes": [
+          {
+            "isDispatched": false,
+            "id": "32625196453600",
+            "contractId": "32625196451744",
+            "priceQuoteId": "32619733556064",
+            "priceQuoteSnapshotId": "32625133828576",
+            "quoteNumber": "ZYZJ/B-J-HJ260013",
+            "quoteName": "宁波纬林机械配件有限公司",
+            "priceQuoteTotal": "0.00",
+            "infoCompletionStatus": "",
+            "receivableStatus": "",
+            "testingDomains": null,
+            "inspectionSubjects": null
+          }
+        ],
+        "attachmentFileIdList": null,
+        "attachmentFileList": []
+      },
+      {
+        "isOpenEnded": true,
+        "contractId": "32625116956960",
+        "contractNo": "",
+        "reportIssuerIds": [],
+        "remark": "",
+        "entrustingPartyId": "32277822570720",
+        "entrustingPartyName": "万华化学（宁波）有限公司",
+        "contractKind": "SUPPLEMENT",
+        "priceKind": "OPEN",
+        "contractCategory": "",
+        "contractAmount": "0.00",
+        "projectName": "",
+        "entrustingAgentName": "梅青阳",
+        "entrustedAgentName": "王宁",
+        "entrustedAgentId": "611159526095192079",
+        "businessOwnerId": "",
+        "businessOwnerName": "",
+        "customerServiceUserId": "",
+        "customerServiceName": "",
+        "paymentMethod": "ONE_TIME_AFTER_EFFECTIVE",
+        "projectStartDate": 0,
+        "approvalStatus": 1,
+        "signStatus": 0,
+        "updatedAt": 1798602427000,
+        "createdAt": 1798602427000,
+        "generatedContractFileId": "",
+        "generatedSignPromiseFileId": "",
+        "technicalAttachmentFileId": "",
+        "technicalAttachmentFile": null,
+        "priceQuotes": null,
+        "attachmentFileIdList": null,
+        "attachmentFileList": []
+      },
+      {
+        "isOpenEnded": false,
+        "contractId": "32624367912736",
+        "contractNo": "ZYZJ/S-J-HJ260001",
+        "reportIssuerIds": [],
+        "remark": "",
+        "entrustingPartyId": "31009786173792",
+        "entrustingPartyName": "宁波帝尔特换热科技有限公司",
+        "contractKind": "SUPPLEMENT",
+        "priceKind": "CLOSED",
+        "contractCategory": "",
+        "contractAmount": "2500.00",
+        "projectName": "宁波帝尔特换热科技有限公司环境检测",
+        "entrustingAgentName": "乐天",
+        "entrustedAgentName": "徐磊杰",
+        "entrustedAgentId": "607664795679719428",
+        "businessOwnerId": "607664795679719428",
+        "businessOwnerName": "徐磊杰",
+        "customerServiceUserId": "602212892372107269",
+        "customerServiceName": "全贺英",
+        "paymentMethod": "ONE_TIME_BEFORE_REPORT",
+        "projectStartDate": 0,
+        "approvalStatus": 7,
+        "signStatus": 2,
+        "updatedAt": 1798602613000,
+        "createdAt": 1798590723000,
+        "generatedContractFileId": "",
+        "generatedSignPromiseFileId": "652756197870403599",
+        "technicalAttachmentFileId": "",
+        "technicalAttachmentFile": null,
+        "priceQuotes": [
+          {
+            "isDispatched": false,
+            "id": "32624367923552",
+            "contractId": "32624367912736",
+            "priceQuoteId": "32619276631136",
+            "priceQuoteSnapshotId": "32620808052832",
+            "quoteNumber": "ZYZJ/B-J-HJ260008",
+            "quoteName": "宁波帝尔特换热科技有限公司环境检测",
+            "priceQuoteTotal": "0.00",
+            "infoCompletionStatus": "",
+            "receivableStatus": "",
+            "testingDomains": null,
+            "inspectionSubjects": null
+          }
+        ],
+        "attachmentFileIdList": null,
+        "attachmentFileList": []
+      }
+    ],
+    "total": 4,
+    "page": 0,
+    "pageSize": 4,
+    "noPage": true
+  },
+  "projects": {
+    "sampling": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 1,
+      "list": [
+        {
+          "projectKind": "委托检测",
+          "remark": "",
+          "id": "825456283942912",
+          "createdAt": 1798602613073,
+          "updatedAt": 1798602613202,
+          "reportIssuerIds": [],
+          "contractNumber": "ZYZJ/S-J-HJ260001",
+          "entrustingPartyName": "宁波帝尔特换热科技有限公司",
+          "projectNumber": "ZYZJ/X-J-HJ270001",
+          "projectName": "宁波帝尔特换热科技有限公司环境检测",
+          "projectPrice": "2500",
+          "balance": "2500",
+          "dutyCycle": "普通",
+          "sampleSource": "采样",
+          "entrustDate": 1798602612743,
+          "projectStartDate": 1798732800000,
+          "endDate": 1830268800000,
+          "testingItemCount": "11",
+          "testingItemNoSampleSubCount": "11",
+          "sampleTypeCurrent": 0,
+          "subjectOrganizationName": "宁波帝尔特换热科技有限公司",
+          "sampleTaskTotalCount": 0,
+          "sampleTaskPendingAssignmentCount": 0,
+          "sampleTaskPendingSamplingCount": 0,
+          "sampleTaskSamplingCount": 0,
+          "sampleTaskPendingTransportCount": 0,
+          "sampleTaskTransportingCount": 0,
+          "sampleTaskPendingReceiveCount": 0,
+          "sampleTaskPendingSendCount": 0,
+          "sampleTaskPendingCollectCount": 0,
+          "sampleTaskPendingTestingCount": 0,
+          "sampleTaskTestingCount": 0,
+          "sampleTaskPendingReportCount": 0,
+          "sampleTaskReportCompletedCount": 0
+        }
+      ],
+      "statusCounts": [
+        {
+          "currentStatus": 0,
+          "count": 0
+        },
+        {
+          "currentStatus": 1,
+          "count": 0
+        },
+        {
+          "currentStatus": 2,
+          "count": 0
+        },
+        {
+          "currentStatus": 3,
+          "count": 0
+        },
+        {
+          "currentStatus": 4,
+          "count": 0
+        },
+        {
+          "currentStatus": 5,
+          "count": 0
+        }
+      ]
+    },
+    "delivery": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": [],
+      "statusCounts": [
+        {
+          "currentStatus": 0,
+          "count": 0
+        },
+        {
+          "currentStatus": 1,
+          "count": 0
+        },
+        {
+          "currentStatus": 2,
+          "count": 0
+        },
+        {
+          "currentStatus": 3,
+          "count": 0
+        },
+        {
+          "currentStatus": 4,
+          "count": 0
+        },
+        {
+          "currentStatus": 5,
+          "count": 0
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "page": 1,
+    "pageSize": 10,
+    "total": 0,
+    "list": []
+  },
+  "detection": {
+    "preparation": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    },
+    "pretreatment": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    },
+    "analysis": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    },
+    "completed": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    }
+  },
+  "reports": {
+    "compile": {
+      "total": 0,
+      "list": []
+    },
+    "review": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    },
+    "approve": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 0,
+      "list": []
+    },
+    "sent": {
+      "list": []
+    }
+  },
+  "histories": {
+    "quoteHistories": {
+      "32625533662368": {
+        "list": [
+          {
+            "workflowId": "01a2c576-1c61-7794-a632-25053cd2b767",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "611159526095192079",
+            "initiatorName": "王宁",
+            "startedAt": 1798609182000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c576-1c64-77eb-95ee-82a5745d4821",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c576-1c68-7a34-8bb9-48c58510f22e",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798609535000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c57b-81a3-7e6e-9e59-104da1ad72c2",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c57b-81a8-7a5f-894e-f7d507448294",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32625421627168": {
+        "list": [
+          {
+            "workflowId": "01a2c55b-e964-7127-abb0-cedfaf141120",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "611159526095192079",
+            "initiatorName": "王宁",
+            "startedAt": 1798607465000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c55b-e972-7405-b450-f25ab8fa46e4",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c55b-e9a5-7a7d-8fed-c091bb47e3ef",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798609541000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c57b-9883-7337-816c-d758ef526d3e",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c57b-9888-7038-a8d3-7f65431bd338",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32625446743264": {
+        "list": [
+          {
+            "workflowId": "01a2c565-8204-7832-a0c3-5dbdcc0607a4",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "611159526095192079",
+            "initiatorName": "王宁",
+            "startedAt": 1798608094000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c565-8207-7be5-8811-2ef616452c31",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c565-820c-7e81-98b2-bee94e34cde0",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798609538000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c57b-8db3-7848-8821-74d363420159",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c57b-8db8-7e68-96a7-1b40f847cbab",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32625410822304": {
+        "list": [
+          {
+            "workflowId": "01a2c566-c22c-7173-844f-f775d7ca95c9",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "607664789975465988",
+            "initiatorName": "郑刚超",
+            "startedAt": 1798608176000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c566-c22f-7157-8635-b91395d3ea8f",
+                "nodeName": "部门经理",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c566-c234-7cf6-8091-edec5ed377b1",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32625221341152": {
+        "list": [
+          {
+            "workflowId": "01a2c533-10e4-7d81-a734-e55916b0f337",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798604788000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c533-10e8-7bf9-9bdd-37771a285f16",
+                "nodeName": "部门经理",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c533-10f2-7450-9788-d2ff3ffa5ae8",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32625025588896": {
+        "error": "Error 1038 (HY001): Out of sort memory, consider increasing server sort buffer size"
+      },
+      "32625016352736": {
+        "list": [
+          {
+            "workflowId": "01a2c577-5437-773b-868d-4cb73c79350b",
+            "approvalType": "PRE_QUOTATION_CHANGE",
+            "approvalTypeName": "预报价变更审批",
+            "status": "underReview",
+            "initiatorId": "611159526095192079",
+            "initiatorName": "王宁",
+            "startedAt": 1798609262000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c577-543a-70ab-9770-3ac6b7a7721a",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c577-543f-7c13-9259-e98056c693ec",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798609529000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c57b-69e1-72a7-9b42-e88b7bbcf0f0",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c57b-69ea-7c82-9f75-78e7f04f6275",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c506-6147-78d5-ba8f-ca0be49d1da7",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "611159526095192079",
+            "initiatorName": "王宁",
+            "startedAt": 1798601859000,
+            "completedAt": 1798602138000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c506-614e-7454-8c91-4a27faea8cac",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c506-6173-7e51-a126-de54a5c6cb73",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "1827",
+                    "reviewedAt": 1798601918000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c507-4581-7575-a57b-84f281dd9d29",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c507-4586-7a64-828e-42f5b98d4356",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798602138000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32624301789856": {
+        "list": [
+          {
+            "workflowId": "01a2c455-2973-743e-982a-65a49d25058f",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "rejected",
+            "initiatorId": "613203795907706895",
+            "initiatorName": "刘臻",
+            "startedAt": 1798590245000,
+            "completedAt": 1798602060000,
+            "conclusion": "{\"text\":\"颗粒物请注明是低浓度还是普通\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c455-2976-7733-a119-f860d8a6f499",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c455-298a-76e8-8b6a-064f35d18d22",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798590512000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c459-3cd1-7bb1-ba0a-48e10fcdd47e",
+                "nodeName": "客服主管",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2c459-3cd6-773c-bf82-e015750a3caa",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "rejected",
+                    "comment": "颗粒物请注明是低浓度还是普通",
+                    "reviewedAt": 1798602060000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32620840204832": {
+        "list": [
+          {
+            "workflowId": "01a2c113-851a-7baf-b63f-f55d43cbe9dd",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "602212901649907717",
+            "initiatorName": "褚震",
+            "startedAt": 1798535612000,
+            "completedAt": 1798602633000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c113-851e-768c-b64f-31770caff936",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c113-8525-7111-a1b3-29fd29fd78bf",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798590522000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c459-639a-7eaa-b8ad-9c8bb06ebbe2",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c459-639f-747b-b72f-9a063be66a43",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798602633000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32621788929888": {
+        "list": [
+          {
+            "workflowId": "01a2c4ec-e54a-79a8-8587-981d59901faa",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798600189000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c4ec-e54e-7c3d-a55a-6747bbb4427b",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4ec-e572-79a5-90b2-5ef2c5c14006",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798600218000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c4ed-55b5-72bc-92ab-7eddde16415e",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4ed-55c3-721d-a8e2-0b120ba6d6b5",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c4b9-7720-746b-873d-3ab1df3aaaae",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "cancelled",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798596819000,
+            "completedAt": 1798600142000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c4b9-772f-7254-95c1-b92738ec736f",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4b9-7764-7c59-9013-3c39609ce73e",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798596871000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c4ba-4419-7752-bc2c-68c84581911c",
+                "nodeName": "客服主管",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4ba-4428-7069-8e1c-bb4b6bfd388a",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32620173644832": {
+        "list": [
+          {
+            "workflowId": "01a2c56d-4c92-7829-8490-ad1e1c8b3dc5",
+            "approvalType": "PRE_QUOTATION_CHANGE",
+            "approvalTypeName": "预报价变更审批",
+            "status": "underReview",
+            "initiatorId": "611150043394605071",
+            "initiatorName": "金曜杰",
+            "startedAt": 1798608604000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c56d-4c96-7143-868c-806c4ab78c98",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c56d-4ca0-79c3-b64a-170801ef0e76",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798608790000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c570-20a3-7f09-8992-f6aeba1563c8",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c570-20ac-77ed-8b6f-639266da5eaa",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c0bf-76d3-7eb2-8902-2cbe1b6fb610",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "611150043394605071",
+            "initiatorName": "金曜杰",
+            "startedAt": 1798530103000,
+            "completedAt": 1798602560000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c0bf-76d7-7672-83f9-cf1940e5cbe8",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0bf-76e1-7640-af2d-406dd7d05c68",
+                    "approverId": "611159526095192079",
+                    "approverName": "王宁",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798592836000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c47c-b303-70bb-8f65-5f93a7e2b236",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c47c-b30b-79a0-938c-7fe90ab2d33c",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798602560000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619989783136": {
+        "list": [
+          {
+            "workflowId": "01a2c0a4-2485-7159-90b8-1047cc049015",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798528312000,
+            "completedAt": 1798534721000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c0a4-2488-7177-94e6-9b3c59081220",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0a4-248e-771e-addf-cc05618d417c",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798528354000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c0a4-c888-71fd-92d5-76fd05e1e689",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0a4-c88e-7555-a63f-27fc54913eb9",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798534721000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619291632032": {
+        "list": [
+          {
+            "workflowId": "01a2bfb6-3428-7e23-85a4-8f77fd52abcf",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798512719000,
+            "completedAt": 1798514952000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bfb6-342b-7a81-9153-be2be703a8ca",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bfb6-3431-7952-b30b-f000b9b3dfe8",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798512947000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2bfb9-af36-75ee-9e3a-9ce88df19ec8",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bfb9-af3b-77e6-b588-4e1ea4da8d1a",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798514952000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619065801760": {
+        "error": "Error 1038 (HY001): Out of sort memory, consider increasing server sort buffer size"
+      },
+      "32619129076832": {
+        "list": [
+          {
+            "workflowId": "01a2bf7f-f7cc-7010-9478-9667ad845c70",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "607664805192400900",
+            "initiatorName": "林尊麟",
+            "startedAt": 1798509164000,
+            "completedAt": 1798514841000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bf7f-f7cf-7b42-af0a-8da043f2b002",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bf7f-f7e7-7911-8601-9f8116355764",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798513130000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2bfbc-78d8-7cba-be1b-f7b1ad1f22b7",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bfbc-78dd-7295-ac22-730e02934ea9",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798514841000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619095869088": {
+        "list": [
+          {
+            "workflowId": "01a2bf84-1567-7099-8b61-505cdc34b099",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "607664795679719428",
+            "initiatorName": "徐磊杰",
+            "startedAt": 1798509434000,
+            "completedAt": 1798510975000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bf84-1569-7b21-add1-658f47c82f8e",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bf84-156f-7235-ab0d-06ec17e1d263",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798509471000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2bf84-a5e3-7ccb-aee1-e08e05f5a2bd",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bf84-a5e9-7179-96a0-c85e56a818e7",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798510975000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32615064566368": {
+        "list": [
+          {
+            "workflowId": "01a2bbb4-8680-7bbe-bb37-9537538d8384",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "passed",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798445500000,
+            "completedAt": 1798515009000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bbb4-8684-7b70-9dc8-7f964cc11d9a",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bbb4-8699-7412-b804-bd1df061ca07",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798446751000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2bbc7-9b81-7446-b6cd-ce9c70408e2c",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bbc7-9b85-749e-ab97-ca41e286007d",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798515009000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32614712580384": {
+        "list": [
+          {
+            "workflowId": "01a2c4e6-c6d6-7742-a280-068bb6844a89",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "underReview",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798599788000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c4e6-c6e6-71e2-980d-98360e12f137",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4e6-c71b-70a7-b4e6-eeaf1c232e0b",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798599823000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c4e7-4cfd-76f7-80a4-600d1921718b",
+                "nodeName": "客服主管",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4e7-4d08-7803-9479-07e5f080a514",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2bba4-b26a-7451-9b54-caee593b0419",
+            "approvalType": "PRE_QUOTATION_CREATE",
+            "approvalTypeName": "预报价审批",
+            "status": "rejected",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798444463000,
+            "completedAt": 1798510989000,
+            "conclusion": "{\"text\":\"价格不合理\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bba4-b26d-7ea1-b95d-cd3d6b356d75",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2bba4-b27b-776e-8c0a-268f2c749edc",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798444566000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2bba6-4604-7b2d-9be0-071dd6524364",
+                "nodeName": "客服主管",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2bba6-460f-760f-bc2d-bbd8524469c2",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "rejected",
+                    "comment": "价格不合理",
+                    "reviewedAt": 1798510989000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "initiationHistories": {
+      "32619820125088": {
+        "list": [
+          {
+            "workflowId": "01a2c064-e9d7-73da-8395-d5c355ada4c9",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "607664805192400900",
+            "initiatorName": "林尊麟",
+            "startedAt": 1798524169000,
+            "completedAt": 1798534797000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c064-e9d9-7b0e-8318-8eac6ecb5b60",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c064-e9de-758c-9af1-0c33d77a10d7",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798525356000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c077-0650-7376-bece-2f93f74ae36f",
+                "nodeName": "商务主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c077-0654-78f8-a615-040118ea336e",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798525879000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c07f-01a7-70e8-9a8f-6a42c3754e1a",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c07f-01ab-7a41-9a18-87abb898b5fe",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798534797000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c021-f5af-795a-941c-eed11e223ad1",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "cancelled",
+            "initiatorId": "607664805192400900",
+            "initiatorName": "林尊麟",
+            "startedAt": 1798519781000,
+            "completedAt": 1798520345000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c021-f5b2-7947-b543-c1d3b8645f32",
+                "nodeName": "技术审核",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c021-f5b8-7dc8-abf0-985d78a695cb",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32620254081184": {
+        "list": [
+          {
+            "workflowId": "01a2c0a8-d2ec-7889-a253-d875021416d5",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798528619000,
+            "completedAt": 1798534616000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c0a8-d2ef-715c-8a8b-a99dca5b8dbb",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0a8-d2f5-7b8b-8599-69b3df92c699",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798528927000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c0ad-868f-78ea-90f1-9ee91a191adc",
+                "nodeName": "商务主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0ad-8696-7dc8-958e-d96d1c300268",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798531658000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c0d7-30e3-7d04-9889-c036edba56a4",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0d7-30f6-719a-8b0c-a3b8002a4e16",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798534616000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32624424242336": {
+        "list": [
+          {
+            "workflowId": "01a2c4d6-92a8-76b9-a674-a30869d80b84",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798598726000,
+            "completedAt": 1798607039000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c4d6-92af-731c-ba88-f8d6837b1e64",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c4d6-92d3-7850-8443-a3a0dbc987d3",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798607039000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c46f-15ab-7d7a-a8e5-a13c255cf136",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "607664797575544836",
+            "initiatorName": "唐科宇",
+            "startedAt": 1798591944000,
+            "completedAt": 1798598158000,
+            "conclusion": "{\"text\":\"废水  金属 选总  总镍、总钡\\n加 有组织废气 出三次值+均值的 备注\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c46f-15b2-7bb5-b644-a1cd565133bd",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2c46f-15bd-7567-89fe-713e1d2ad0ca",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "废水  金属 选总  总镍、总钡\n加 有组织废气 出三次值+均值的 备注",
+                    "reviewedAt": 1798598158000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619733556064": {
+        "list": [
+          {
+            "workflowId": "01a2c0dc-f4e4-7ab2-93b7-0797a36909e0",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798532036000,
+            "completedAt": 1798602690000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c0dc-f4e7-7a34-b3ed-9df7e5f959fa",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0dc-f4ef-79a9-8540-d9c45e93282d",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798537438000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c12f-63a5-7333-9927-c752c2a47c31",
+                "nodeName": "商务主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c12f-63ab-789f-b2ec-b795503a3625",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798590519000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c459-5571-78f7-98a2-8c0fff9641cf",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c459-5577-7af4-a0f1-85124d759d6e",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798602690000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c070-c2c8-79d3-a68e-df7dde376ec3",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798524945000,
+            "completedAt": 1798525350000,
+            "conclusion": "{\"text\":\"热处理废气排放口   非甲烷总烃的样品个数  要改\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c070-c2cb-748c-99ed-3b2b4ce8d6be",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2c070-c2d3-7540-8705-45a3a6eebfb8",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "热处理废气排放口   非甲烷总烃的样品个数  要改",
+                    "reviewedAt": 1798525350000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c028-1a44-732c-bc23-c55b87bfcdcc",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "cancelled",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798520183000,
+            "completedAt": 1798520389000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c028-1a47-7b78-b03e-3467f5eb8300",
+                "nodeName": "技术审核",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c028-1a4e-7388-bf3d-5473cb733398",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c01d-52b5-702a-b7cc-38059af214fd",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798519477000,
+            "completedAt": 1798519944000,
+            "conclusion": "{\"text\":\"1、热处理废气排放口  要加含氧量 \\n2、无组织废气 总悬浮颗粒物 不能选日均值  选小时值\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c01d-52b7-7b0e-8688-d1d109f9f536",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2c01d-52be-70bf-a71d-fcdb779fbf66",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "1、热处理废气排放口  要加含氧量 \n2、无组织废气 总悬浮颗粒物 不能选日均值  选小时值",
+                    "reviewedAt": 1798519944000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619276631136": {
+        "list": [
+          {
+            "workflowId": "01a2c038-a5ae-7340-b1e5-de6bbd2c1ba1",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "607664795679719428",
+            "initiatorName": "徐磊杰",
+            "startedAt": 1798521268000,
+            "completedAt": 1798535099000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c038-a5b0-7d21-a7af-67d804df3196",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c038-a5b7-73c9-8fb2-954250589d69",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798522558000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c04c-555d-77c0-b7ad-bea6bf0ea3c3",
+                "nodeName": "商务主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c04c-5565-72ef-a5df-db3dc40d22d2",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798523990000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c062-2f5b-78ab-a879-13f20f5b3de0",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c062-2f61-78ce-8da2-0a9044739495",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798535099000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c02a-5ca7-7ef8-a601-71cc02bead30",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "607664795679719428",
+            "initiatorName": "徐磊杰",
+            "startedAt": 1798520331000,
+            "completedAt": 1798520640000,
+            "conclusion": "{\"text\":\"退一下\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c02a-5caa-78d6-bf43-737569a79fb5",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2c02a-5cb0-7266-bd66-0027b4e5e5e2",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "退一下",
+                    "reviewedAt": 1798520640000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2bfa1-b37d-77b0-ab90-cc830ec71e9b",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "607664795679719428",
+            "initiatorName": "徐磊杰",
+            "startedAt": 1798511375000,
+            "completedAt": 1798519747000,
+            "conclusion": "{\"text\":\"改色度和挥发酚的方法\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bfa1-b381-7124-9809-ce4351ab644d",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2bfa1-b392-7acc-b1b0-5933bcad715f",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "改色度和挥发酚的方法",
+                    "reviewedAt": 1798519747000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32619319612704": {
+        "list": [
+          {
+            "workflowId": "01a2c445-42da-778a-a053-aacde7b5ca22",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "passed",
+            "initiatorId": "602212890476281861",
+            "initiatorName": "沈辰辰",
+            "startedAt": 1798589203000,
+            "completedAt": 1798596569000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c445-42f7-7eed-a68b-42a437376fac",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c445-42ff-78c2-a272-c68e7bd298e2",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798596569000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c0fc-d640-7046-8841-a76bf1fdddb8",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "cancelled",
+            "initiatorId": "602212890476281861",
+            "initiatorName": "沈辰辰",
+            "startedAt": 1798534125000,
+            "completedAt": 1798589158000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c0fc-d645-70dc-acbc-3ba374bc6df1",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0fc-d64f-771a-8c37-a765b41c2834",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798537395000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c12e-b94e-7c3b-9f6c-f248ffd953dd",
+                "nodeName": "领导审批",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c12e-b956-780c-9d07-e55535f392fb",
+                    "approverId": "602212871903903749",
+                    "approverName": "方煌熔",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c0e5-ea38-7bfd-859a-414b6139013d",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "cancelled",
+            "initiatorId": "602212890476281861",
+            "initiatorName": "沈辰辰",
+            "startedAt": 1798532623000,
+            "completedAt": 1798533483000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c0e5-ea3c-7140-9f6c-8405a6d5d5f5",
+                "nodeName": "技术审核",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c0e5-ea45-758d-ae31-833ee7fdb866",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2c05e-d5b5-72df-8a76-b519c407e14c",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "cancelled",
+            "initiatorId": "602212890476281861",
+            "initiatorName": "沈辰辰",
+            "startedAt": 1798523770000,
+            "completedAt": 1798532563000,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c05e-d5b7-7ca2-a2ff-7e58a10874c9",
+                "nodeName": "技术审核",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c05e-d5bf-7894-a138-28f560bb757f",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798524390000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c068-4a70-7b7c-a7e2-39fe15581c75",
+                "nodeName": "领导审批",
+                "status": "cancelled",
+                "approvers": [
+                  {
+                    "taskId": "01a2c068-4a7a-793f-843c-4c03e20b3741",
+                    "approverId": "602212871903903749",
+                    "approverName": "方煌熔",
+                    "status": "cancelled",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "workflowId": "01a2bfd3-6739-769c-9780-8882809207c2",
+            "approvalType": "QUOTATION_CREATE",
+            "approvalTypeName": "报价审批",
+            "status": "rejected",
+            "initiatorId": "602212890476281861",
+            "initiatorName": "沈辰辰",
+            "startedAt": 1798514633000,
+            "completedAt": 1798522458000,
+            "conclusion": "{\"text\":\"生活废水总排口   COD  选HJ 399 \\n无组织的总悬浮颗粒物  选小时值  \\n有组织废气的 样品数\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2bfd3-673c-76e2-af3b-e15b09a43766",
+                "nodeName": "技术审核",
+                "status": "rejected",
+                "approvers": [
+                  {
+                    "taskId": "01a2bfd3-6745-7dcd-b41e-9ffa7bc23dc9",
+                    "approverId": "602212942418542597",
+                    "approverName": "廖银辉",
+                    "status": "rejected",
+                    "comment": "生活废水总排口   COD  选HJ 399 \n无组织的总悬浮颗粒物  选小时值  \n有组织废气的 样品数",
+                    "reviewedAt": 1798522458000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "contractHistories": {
+      "32625526913888": {
+        "list": []
+      },
+      "32625116956960": {
+        "list": []
+      },
+      "32625196451744": {
+        "list": [
+          {
+            "workflowId": "01a2c528-63b8-7dc4-9371-a77ac122e8ea",
+            "approvalType": "CONTRACT_DOCUMENT_APPROVAL",
+            "approvalTypeName": "合同文件审批",
+            "status": "underReview",
+            "initiatorId": "607664791871291396",
+            "initiatorName": "孙健超",
+            "startedAt": 1798604088000,
+            "completedAt": 0,
+            "conclusion": "",
+            "nodes": [
+              {
+                "nodeId": "01a2c528-63c5-7f12-b9b0-659c42e575c5",
+                "nodeName": "部门经理",
+                "status": "underReview",
+                "approvers": [
+                  {
+                    "taskId": "01a2c528-63ee-7656-9a1c-ba74dde5e4f0",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "underReview",
+                    "comment": "",
+                    "reviewedAt": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "32624367912736": {
+        "list": [
+          {
+            "workflowId": "01a2c464-3a38-7714-95ac-64818439bc7f",
+            "approvalType": "CONTRACT_COMMITMENT",
+            "approvalTypeName": "承诺书审批",
+            "status": "passed",
+            "initiatorId": "607664795679719428",
+            "initiatorName": "徐磊杰",
+            "startedAt": 1798591233000,
+            "completedAt": 1798602612000,
+            "conclusion": "{\"text\":\"同意\"}",
+            "nodes": [
+              {
+                "nodeId": "01a2c464-3a3b-7806-a48d-3291278b1f53",
+                "nodeName": "部门经理",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c464-3a69-7c65-8f96-4af92012f8e2",
+                    "approverId": "602212896079872005",
+                    "approverName": "井瑜",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798591246000
+                  }
+                ]
+              },
+              {
+                "nodeId": "01a2c464-6f50-769d-ae40-13dbdbc9d99f",
+                "nodeName": "客服主管",
+                "status": "passed",
+                "approvers": [
+                  {
+                    "taskId": "01a2c464-6f54-7de4-91d9-5bf06fd54d0b",
+                    "approverId": "602212890476281861",
+                    "approverName": "沈辰辰",
+                    "status": "passed",
+                    "comment": "同意",
+                    "reviewedAt": 1798602612000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "contractLogs": {
+      "32625526913888": {
+        "list": [
+          {
+            "id": "14",
+            "action": "edit",
+            "actionName": "编辑合同",
+            "operatorType": "user",
+            "operatorId": "602212890476281861",
+            "operatorName": "沈辰辰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798609410000
+          },
+          {
+            "id": "13",
+            "action": "create",
+            "actionName": "创建合同",
+            "operatorType": "user",
+            "operatorId": "602212890476281861",
+            "operatorName": "沈辰辰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798608833000
+          }
+        ],
+        "total": 2
+      },
+      "32625116956960": {
+        "list": [
+          {
+            "id": "6",
+            "action": "create",
+            "actionName": "创建合同",
+            "operatorType": "user",
+            "operatorId": "611159526095192079",
+            "operatorName": "王宁",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798602427000
+          }
+        ],
+        "total": 1
+      },
+      "32625196451744": {
+        "list": [
+          {
+            "id": "12",
+            "action": "upload_contract_file",
+            "actionName": "上传合同文件",
+            "operatorType": "user",
+            "operatorId": "607664791871291396",
+            "operatorName": "孙健超",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [
+              "652758651102035983"
+            ],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798604088000
+          },
+          {
+            "id": "11",
+            "action": "confirm",
+            "actionName": "直接确认合同",
+            "operatorType": "user",
+            "operatorId": "607664791871291396",
+            "operatorName": "孙健超",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798604043000
+          },
+          {
+            "id": "10",
+            "action": "edit",
+            "actionName": "编辑合同",
+            "operatorType": "user",
+            "operatorId": "607664791871291396",
+            "operatorName": "孙健超",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798603809000
+          },
+          {
+            "id": "9",
+            "action": "create",
+            "actionName": "创建合同",
+            "operatorType": "user",
+            "operatorId": "607664791871291396",
+            "operatorName": "孙健超",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798603669000
+          }
+        ],
+        "total": 4
+      },
+      "32624367912736": {
+        "list": [
+          {
+            "id": "5",
+            "action": "copy_signing_link",
+            "actionName": "复制签署链接",
+            "operatorType": "user",
+            "operatorId": "616505838168702991",
+            "operatorName": "李渝",
+            "entrustingPartyId": "32624367912800",
+            "entrustingPartyName": "宁波帝尔特换热科技有限公司",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798593048000
+          },
+          {
+            "id": "4",
+            "action": "submit_sign_promise",
+            "actionName": "提交承诺书审批",
+            "operatorType": "user",
+            "operatorId": "607664795679719428",
+            "operatorName": "徐磊杰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798591233000
+          },
+          {
+            "id": "3",
+            "action": "confirm",
+            "actionName": "直接确认合同",
+            "operatorType": "user",
+            "operatorId": "607664795679719428",
+            "operatorName": "徐磊杰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798591125000
+          },
+          {
+            "id": "2",
+            "action": "edit",
+            "actionName": "编辑合同",
+            "operatorType": "user",
+            "operatorId": "607664795679719428",
+            "operatorName": "徐磊杰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798590937000
+          },
+          {
+            "id": "1",
+            "action": "create",
+            "actionName": "创建合同",
+            "operatorType": "user",
+            "operatorId": "607664795679719428",
+            "operatorName": "徐磊杰",
+            "entrustingPartyId": "",
+            "entrustingPartyName": "",
+            "fileIds": [],
+            "replacedLink": false,
+            "resetSignature": false,
+            "operatedAt": 1798590723000
+          }
+        ],
+        "total": 5
+      }
+    }
+  }
+}
